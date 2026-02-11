@@ -1,0 +1,29 @@
+body{
+  margin:0;
+  font-family: Arial;
+  background:#09380085;
+}
+
+header{
+  background:#3e2723;
+  color:white;
+  padding:15px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+nav a{
+  color:white;
+  margin:0 10px;
+  text-decoration:Lobster;
+}
+
+.hero{
+  height:80vh;
+  background: url('../images/coffee.jpg');
+  background-size:cover;
+  color:rgb(97, 12, 12);
+  text-align:center;
+  padding-top:150px;
+}
